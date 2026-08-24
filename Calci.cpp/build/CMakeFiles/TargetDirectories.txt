@@ -1,0 +1,3 @@
+D:/AGRIM/Desktop/Programming Languages/c++/Calci.cpp/build/CMakeFiles/Calculator.dir
+D:/AGRIM/Desktop/Programming Languages/c++/Calci.cpp/build/CMakeFiles/edit_cache.dir
+D:/AGRIM/Desktop/Programming Languages/c++/Calci.cpp/build/CMakeFiles/rebuild_cache.dir
